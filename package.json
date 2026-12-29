@@ -3,12 +3,15 @@
   "description": "Shareable dprint configuration file.",
   "version": "1.0.0",
   "author": "Pig Fang <g-plane@hotmail.com>",
-  "repository": "g-plane/dprint-config",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/g-plane/dprint-config.git"
+  },
   "private": false,
   "license": "MIT",
   "main": "dprint.json",
   "exports": {
-    ".": "dprint.json"
+    ".": "./dprint.json"
   },
   "files": [
     "dprint.json"
