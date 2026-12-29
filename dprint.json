@@ -4,7 +4,7 @@
   "newLineKind": "lf",
   "useTabs": false,
   "typescript": {
-    "semiColons": "asi",
+    "semicolons": "asi",
     "quoteStyle": "preferSingle",
     "useBraces": "always",
     "singleBodyPosition": "nextLine",
@@ -64,10 +64,10 @@
   },
   "excludes": ["**/node_modules", "**/target", "**/dist", "pnpm-lock.yaml"],
   "plugins": [
-    "npm:@dprint/typescript@0.98.0",
-    "npm:dprint-plugin-malva@0.16.0",
-    "npm:dprint-plugin-markup@0.27.6",
-    "npm:@dprint/json@0.25.2",
+    "npm:@dprint/typescript@0.104.2",
+    "npm:dprint-plugin-malva@0.16.2",
+    "npm:dprint-plugin-markup@0.28.0",
+    "npm:@dprint/json@0.28.3",
     "npm:dprint-plugin-yaml@0.6.0"
   ]
 }
