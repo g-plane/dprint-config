@@ -1,7 +1,7 @@
 {
   "name": "@gplane/dprint-config",
   "description": "Shareable dprint configuration file.",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "author": "Pig Fang <g-plane@hotmail.com>",
   "repository": {
     "type": "git",
